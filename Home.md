@@ -1,0 +1,1 @@
+Welcome to the setup-simple-pptp-vpn wiki!
