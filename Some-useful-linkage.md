@@ -10,4 +10,11 @@
 5. 创建并启动好EC后就可以使用SSH或者PUTTY来连接远程的服务器了，PUTTY连接的方法参见：
 [AWS Doc: 使用 PuTTY 从 Windows 连接到 Linux 实例](https://docs.aws.amazon.com/zh_cn/AWSEC2/latest/UserGuide/putty.html?icmpid=docs_ec2_console)
 
-5. 连接远程EC2之后，
+5. 连接远程EC2之后，执行下面的命令：
+wget https://raw.github.com/ace-yang/setup-simple-pptp-vpn/master/setup.sh
+sudo sh setup.sh -u _<your-VPN-Username>_ -P _<your VPN password>_
+如果使用用-u 和-P的参数，会默认生成一对用户名密码，执行后显示给你看
+
+6. 如果要增加多个账户，可以编辑/etc/ppp/chap-secrets, 一行一个账户（要用sudo chmod 命令修改文件权限）
+
+7. 在Windows7中增加VPN的设置，自行Google一下“Windows 7 PPTP VPN”
