@@ -11,8 +11,11 @@
 [AWS Doc: 使用 PuTTY 从 Windows 连接到 Linux 实例](https://docs.aws.amazon.com/zh_cn/AWSEC2/latest/UserGuide/putty.html?icmpid=docs_ec2_console)
 
 5. 连接远程EC2之后，执行下面的命令：
+
 wget https://raw.github.com/ace-yang/setup-simple-pptp-vpn/master/setup.sh
+
 sudo sh setup.sh -u _<your-VPN-Username>_ -P _<your VPN password>_
+
 如果使用用-u 和-P的参数，会默认生成一对用户名密码，执行后显示给你看
 
 6. 如果要增加多个账户，可以编辑/etc/ppp/chap-secrets, 一行一个账户（要用sudo chmod 命令修改文件权限）
