@@ -16,7 +16,7 @@ wget https://raw.github.com/ace-yang/setup-simple-pptp-vpn/master/setup.sh
 
 sudo sh setup.sh -u _<your-VPN-Username>_ -P _<your VPN password>_
 
-如果使用用-u 和-P的参数，会默认生成一对用户名密码，执行后显示给你看
+如果未使用-u 和-P的参数，会默认生成一对用户名密码，执行后显示给你看
 
 6. 如果要增加多个账户，可以编辑/etc/ppp/chap-secrets, 一行一个账户（要用sudo chmod 命令修改文件权限）
 
